@@ -4,3 +4,17 @@ version: '${version}'
 api-version: '26.3'
 libraries:
   - org.jetbrains.kotlin:kotlin-stdlib:2.4.21
+commands:
+  dv:
+    description: Davichi administration
+permissions:
+  davichi.server:
+    default: op
+  davichi.users:
+    default: op
+  davichi.regions:
+    default: op
+  davichi.permissions:
+    default: op
+  davichi.bypass:
+    default: op
